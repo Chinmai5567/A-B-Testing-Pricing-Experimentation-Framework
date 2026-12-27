@@ -1,0 +1,13 @@
+{
+  "raw_assignments": 36258,
+  "raw_orders": 4392,
+  "clean_assignments": 36000,
+  "clean_orders": 4386,
+  "duplicate_assignments_removed": 188,
+  "flicker_users_excluded": 35,
+  "flicker_rows_removed": 70,
+  "outlier_bot_orders_removed": 6,
+  "orphan_orders_removed": 0,
+  "missing_device_filled": 374,
+  "text_values_standardized": 781
+}

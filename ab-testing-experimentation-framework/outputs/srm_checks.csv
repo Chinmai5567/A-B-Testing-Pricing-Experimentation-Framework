@@ -1,0 +1,3 @@
+experiment_id,n_control,n_treatment,total,control_share_pct,treatment_share_pct,chi2_stat,p_value,status
+EXP-01-FREE-DELIVERY,12973,13027,26000,49.9,50.1,0.112,0.7377052117394292,PASS
+EXP-02-PRICING-BANNER,4730,5270,10000,47.3,52.7,29.16,6.66408970229071e-08,FAIL (SRM Detected)

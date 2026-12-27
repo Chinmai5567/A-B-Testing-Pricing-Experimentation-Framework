@@ -1,0 +1,5 @@
+experiment_id,metric,control,treatment,rel_lift_pct,p_value,significant,srm_status
+EXP-01-FREE-DELIVERY,Conversion Rate (%),11.316,13.449,18.85,0.0,True,PASS
+EXP-01-FREE-DELIVERY,Revenue per User (INR),156.19,174.96,12.02,0.001324,True,PASS
+EXP-01-FREE-DELIVERY,Gross Margin per User (INR),48.03,52.82,9.96,0.007762,True,PASS
+EXP-02-PRICING-BANNER,Conversion Rate (%),9.535,10.721,12.44,0.04997,False,FAIL (SRM Detected)

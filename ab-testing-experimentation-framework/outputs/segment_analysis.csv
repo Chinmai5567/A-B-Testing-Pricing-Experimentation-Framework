@@ -1,0 +1,10 @@
+dimension,segment,control_users,treatment_users,control_cvr_pct,treatment_cvr_pct,abs_lift_pp,rel_lift_pct,p_value,bonferroni_alpha,sig_bonferroni,margin_lift_per_user
+channel,instagram_ads,3597,3599,9.925,11.059,1.134,11.42,0.116624,0.00556,False,2.96
+channel,organic,4250,4216,11.506,14.824,3.319,28.84,6e-06,0.00556,True,9.34
+channel,paid_search,3151,3219,10.949,13.389,2.44,22.29,0.002909,0.00556,True,5.12
+channel,referral,1975,1993,14.025,14.952,0.927,6.61,0.406856,0.00556,False,-2.16
+device,desktop,4094,4105,13.361,14.324,0.963,7.21,0.206797,0.00556,False,2.03
+device,mobile,8698,8729,10.393,12.98,2.587,24.89,0.0,0.00556,True,5.6
+user_tier,new,6128,6244,9.824,12.14,2.316,23.57,3.8e-05,0.00556,True,6.21
+user_tier,returning,4883,4819,11.653,13.841,2.188,18.78,0.001228,0.00556,True,3.85
+user_tier,vip,1962,1964,15.138,16.65,1.512,9.99,0.195094,0.00556,False,3.32

@@ -1,0 +1,5 @@
+experiment_id,variant,assigned_users,converting_users,conversion_rate_pct,total_revenue,revenue_per_user,margin_per_user,avg_order_value
+EXP-01-FREE-DELIVERY,control,12973,1468,11.316,2026191.26,156.19,48.03,1380.24
+EXP-01-FREE-DELIVERY,treatment,13027,1752,13.449,2279239.2,174.96,52.82,1300.94
+EXP-02-PRICING-BANNER,control,4730,451,9.535,555924.09,117.53,35.58,1232.65
+EXP-02-PRICING-BANNER,treatment,5270,565,10.721,659707.27,125.18,37.95,1167.62
